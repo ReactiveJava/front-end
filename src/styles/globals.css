@@ -1,0 +1,49 @@
+:root {
+  --ink: #1e2b2d;
+  --sand: #f6efe6;
+  --mist: #dfe9e5;
+  --ocean: #2a837b;
+  --coral: #f16b50;
+  --glow: rgba(241, 107, 80, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: radial-gradient(circle at top left, #ffffff 0%, var(--sand) 40%, #efe7dd 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  z-index: -1;
+  filter: blur(0);
+  opacity: 0.5;
+}
+
+body::before {
+  top: -120px;
+  right: -140px;
+  background: radial-gradient(circle, rgba(82, 200, 178, 0.35), transparent 70%);
+}
+
+body::after {
+  bottom: -160px;
+  left: -140px;
+  background: radial-gradient(circle, var(--glow), transparent 70%);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
